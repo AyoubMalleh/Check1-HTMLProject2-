@@ -1,0 +1,13 @@
+body{
+    background-color: antiquewhite;
+}
+#first_title{
+    color: brown;
+    text-align: center;
+}
+.second_title{
+    color: cornflowerblue;
+}
+.third_title{
+    color: cadetblue;
+}
